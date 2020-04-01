@@ -1,0 +1,1 @@
+If you see something that doesn't look quite right, please open an issue [here](https://github.com/iamtomhewitt/home-dashboard/issues). Give it an appropriate title, and include any logs from your dashboard (which can be found by pressing the `Logs` button).
