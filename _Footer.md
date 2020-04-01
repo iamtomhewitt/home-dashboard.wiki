@@ -1,1 +1,1 @@
-Built with ❤︎ by [Tom Hewitt]("https://github.com/iamtomhewitt")
+<p align="center">Built with ❤︎ by <a href="https://github.com/iamtomhewitt">Tom Hewitt</a></p>
